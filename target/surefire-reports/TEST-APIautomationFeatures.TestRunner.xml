@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="APIautomationFeatures.TestRunner" time="5.043" tests="18" errors="2" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="18"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation\target\test-classes;C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation\target\classes;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-apache\0.9.6\karate-apache-0.9.6.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.12\httpclient-4.5.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Santhiya Nagarajan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.12\httpmime-4.5.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.25\jcl-over-slf4j-1.7.25.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ch\qos\logback\logback-classic\1.2.3\logback-classic-1.2.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ch\qos\logback\logback-core\1.2.3\logback-core-1.2.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-junit4\1.2.0\karate-junit4-1.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-core\1.2.0\karate-core-1.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\js\js-scriptengine\21.2.0\js-scriptengine-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\sdk\graal-sdk\21.2.0\graal-sdk-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\js\js\21.2.0\js-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\regex\regex\21.2.0\regex-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\truffle\truffle-api\21.2.0\truffle-api-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\ibm\icu\icu4j\69.1\icu4j-69.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\thymeleaf\thymeleaf\3.0.14.RELEASE\thymeleaf-3.0.14.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ognl\ognl\3.1.26\ognl-3.1.26.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\javassist\javassist\3.20.0-GA\javassist-3.20.0-GA.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\attoparser\attoparser\2.0.5.RELEASE\attoparser-2.0.5.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\linecorp\armeria\armeria\1.13.4\armeria-1.13.4.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.0\jackson-core-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.0\jackson-annotations-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.0\jackson-databind-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\micrometer\micrometer-core\1.7.6\micrometer-core-1.7.6.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\hdrhistogram\HdrHistogram\2.1.12\HdrHistogram-2.1.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport\4.1.70.Final\netty-transport-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-common\4.1.70.Final\netty-common-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-buffer\4.1.70.Final\netty-buffer-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver\4.1.70.Final\netty-resolver-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-http2\4.1.70.Final\netty-codec-http2-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec\4.1.70.Final\netty-codec-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-handler\4.1.70.Final\netty-handler-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-http\4.1.70.Final\netty-codec-http-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-haproxy\4.1.70.Final\netty-codec-haproxy-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns\4.1.70.Final\netty-resolver-dns-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-dns\4.1.70.Final\netty-codec-dns-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\reactivestreams\reactive-streams\1.0.3\reactive-streams-1.0.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.70.Final\netty-resolver-dns-native-macos-4.1.70.Final-osx-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.70.Final\netty-resolver-dns-classes-macos-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.70.Final\netty-transport-native-unix-common-4.1.70.Final-linux-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-epoll\4.1.70.Final\netty-transport-native-epoll-4.1.70.Final-linux-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.70.Final\netty-transport-native-unix-common-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.70.Final\netty-transport-classes-epoll-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.44.Final\netty-tcnative-boringssl-static-2.0.44.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-handler-proxy\4.1.70.Final\netty-handler-proxy-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-socks\4.1.70.Final\netty-codec-socks-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.6.0\brotli4j-1.6.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.6.0\native-windows-x86_64-1.6.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\antlr\antlr4-runtime\4.9.2\antlr4-runtime-4.9.2.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\net\minidev\json-smart\2.4.7\json-smart-2.4.7.jar;C:\Users\Santhiya Nagarajan\.m2\repository\net\minidev\accessors-smart\2.4.7\accessors-smart-2.4.7.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\cukes\cucumber-java\1.2.5\cucumber-java-1.2.5.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\cukes\cucumber-core\1.2.5\cucumber-core-1.2.5.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar;C:\Users\Santhiya Nagarajan\.m2\repository\de\siegmar\fastcsv\2.0.0\fastcsv-2.0.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\picocli\picocli\4.6.1\picocli-4.6.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\github\classgraph\classgraph\4.8.108\classgraph-4.8.108.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="18"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-18\bin"/>
+    <property name="sun.java.command" value="C:\Users\SANTHI~1\AppData\Local\Temp\surefire3276263877242435005\surefirebooter1122865160261188720.jar C:\Users\Santhiya Nagarajan\AppData\Local\Temp\surefire3276263877242435005 2022-10-09T11-59-03_483-jvmRun1 surefire8405116648158086227tmp surefire_017445132731403720621tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation\target\test-classes;C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation\target\classes;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-apache\0.9.6\karate-apache-0.9.6.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpclient\4.5.12\httpclient-4.5.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\Santhiya Nagarajan\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\apache\httpcomponents\httpmime\4.5.12\httpmime-4.5.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.25\jcl-over-slf4j-1.7.25.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ch\qos\logback\logback-classic\1.2.3\logback-classic-1.2.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ch\qos\logback\logback-core\1.2.3\logback-core-1.2.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-junit4\1.2.0\karate-junit4-1.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\intuit\karate\karate-core\1.2.0\karate-core-1.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\js\js-scriptengine\21.2.0\js-scriptengine-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\sdk\graal-sdk\21.2.0\graal-sdk-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\js\js\21.2.0\js-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\regex\regex\21.2.0\regex-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\graalvm\truffle\truffle-api\21.2.0\truffle-api-21.2.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\ibm\icu\icu4j\69.1\icu4j-69.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\thymeleaf\thymeleaf\3.0.14.RELEASE\thymeleaf-3.0.14.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\ognl\ognl\3.1.26\ognl-3.1.26.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\javassist\javassist\3.20.0-GA\javassist-3.20.0-GA.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\attoparser\attoparser\2.0.5.RELEASE\attoparser-2.0.5.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\linecorp\armeria\armeria\1.13.4\armeria-1.13.4.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.0\jackson-core-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.0\jackson-annotations-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.0\jackson-databind-2.13.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\micrometer\micrometer-core\1.7.6\micrometer-core-1.7.6.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\hdrhistogram\HdrHistogram\2.1.12\HdrHistogram-2.1.12.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport\4.1.70.Final\netty-transport-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-common\4.1.70.Final\netty-common-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-buffer\4.1.70.Final\netty-buffer-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver\4.1.70.Final\netty-resolver-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-http2\4.1.70.Final\netty-codec-http2-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec\4.1.70.Final\netty-codec-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-handler\4.1.70.Final\netty-handler-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-http\4.1.70.Final\netty-codec-http-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-haproxy\4.1.70.Final\netty-codec-haproxy-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns\4.1.70.Final\netty-resolver-dns-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-dns\4.1.70.Final\netty-codec-dns-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\reactivestreams\reactive-streams\1.0.3\reactive-streams-1.0.3.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.70.Final\netty-resolver-dns-native-macos-4.1.70.Final-osx-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.70.Final\netty-resolver-dns-classes-macos-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.70.Final\netty-transport-native-unix-common-4.1.70.Final-linux-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-epoll\4.1.70.Final\netty-transport-native-epoll-4.1.70.Final-linux-x86_64.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.70.Final\netty-transport-native-unix-common-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.70.Final\netty-transport-classes-epoll-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.44.Final\netty-tcnative-boringssl-static-2.0.44.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-handler-proxy\4.1.70.Final\netty-handler-proxy-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\netty\netty-codec-socks\4.1.70.Final\netty-codec-socks-4.1.70.Final.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.6.0\brotli4j-1.6.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.6.0\native-windows-x86_64-1.6.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\antlr\antlr4-runtime\4.9.2\antlr4-runtime-4.9.2.jar;C:\Users\Santhiya Nagarajan\.m2\repository\com\jayway\jsonpath\json-path\2.7.0\json-path-2.7.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\net\minidev\json-smart\2.4.7\json-smart-2.4.7.jar;C:\Users\Santhiya Nagarajan\.m2\repository\net\minidev\accessors-smart\2.4.7\accessors-smart-2.4.7.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\cukes\cucumber-java\1.2.5\cucumber-java-1.2.5.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\cukes\cucumber-core\1.2.5\cucumber-core-1.2.5.jar;C:\Users\Santhiya Nagarajan\.m2\repository\org\yaml\snakeyaml\1.29\snakeyaml-1.29.jar;C:\Users\Santhiya Nagarajan\.m2\repository\de\siegmar\fastcsv\2.0.0\fastcsv-2.0.0.jar;C:\Users\Santhiya Nagarajan\.m2\repository\info\picocli\picocli\4.6.1\picocli-4.6.1.jar;C:\Users\Santhiya Nagarajan\.m2\repository\io\github\classgraph\classgraph\4.8.108\classgraph-4.8.108.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Santhiya Nagarajan"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-03-22"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-18"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\SANTHI~1\AppData\Local\Temp\surefire3276263877242435005\surefirebooter1122865160261188720.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="18+36-2087"/>
+    <property name="user.name" value="Santhiya Nagarajan"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Santhiya Nagarajan\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\SANTHI~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="18"/>
+    <property name="user.dir" value="C:\Users\Santhiya Nagarajan\eclipse-workspace\karateAPIautomation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-18\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\Java\jdk-18\bin;C:\Users\apache-maven-3.8.6-bin\apache-maven-3.8.6\bin;C:\Users\Santhiya Nagarajan\AppData\Local\Microsoft\WindowsApps;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="18+36-2087"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="62.0"/>
+  </properties>
+  <testcase name="[1:7] Global Variable - Demo 1" classname="[APIautomationFeatures/ConfigDemo] karate-config Demo" time="0.016"/>
+  <testcase name="[2:10] BaseURL - Demo 2" classname="[APIautomationFeatures/ConfigDemo] karate-config Demo" time="0.526">
+    <error message="status code was: 404, expected: 200, response time in milliseconds: 291, url: https://reqres.in/api/default/users/2, response: &#10;{}&#10;classpath:APIautomationFeatures/ConfigDemo.feature:13" type="com.intuit.karate.KarateException">com.intuit.karate.KarateException: 
+status code was: 404, expected: 200, response time in milliseconds: 291, url: https://reqres.in/api/default/users/2, response: 
+{}
+classpath:APIautomationFeatures/ConfigDemo.feature:13
+</error>
+    <system-out><![CDATA[11:59:05.278 [main] INFO com.intuit.karate - The value of env is: null 
+11:59:05.455 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies - CookieSpec selected: karate
+11:59:05.459 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache - Auth cache not set in the context
+11:59:05.462 [main] DEBUG com.intuit.karate - request:
+1 > GET https://reqres.in/api/default/users/2
+1 > Accept: application/json
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/18)
+1 > Accept-Encoding: gzip,deflate
+
+
+11:59:05.462 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection request: [route: {s}->https://reqres.in:443][total available: 0; route allocated: 0 of 5; total allocated: 0 of 10]
+11:59:05.468 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection leased: [id: 0][route: {s}->https://reqres.in:443][total available: 0; route allocated: 1 of 5; total allocated: 1 of 10]
+11:59:05.469 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Opening connection {s}->https://reqres.in:443
+11:59:05.478 [main] DEBUG org.apache.http.impl.conn.DefaultHttpClientConnectionOperator - Connecting to reqres.in/104.26.10.213:443
+11:59:05.478 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Connecting socket to reqres.in/104.26.10.213:443 with timeout 5000
+11:59:05.531 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Enabled protocols: [TLSv1.3, TLSv1.2]
+11:59:05.531 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Enabled cipher suites:[TLS_AES_256_GCM_SHA384, TLS_AES_128_GCM_SHA256, TLS_CHACHA20_POLY1305_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_DHE_RSA_WITH_AES_256_GCM_SHA384, TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256, TLS_DHE_DSS_WITH_AES_256_GCM_SHA384, TLS_DHE_RSA_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256, TLS_DHE_RSA_WITH_AES_256_CBC_SHA256, TLS_DHE_DSS_WITH_AES_256_CBC_SHA256, TLS_DHE_RSA_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384, TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384, TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256, TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_DHE_RSA_WITH_AES_256_CBC_SHA, TLS_DHE_DSS_WITH_AES_256_CBC_SHA, TLS_DHE_RSA_WITH_AES_128_CBC_SHA, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA, TLS_ECDH_RSA_WITH_AES_256_CBC_SHA, TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA, TLS_ECDH_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_256_CBC_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA256, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_EMPTY_RENEGOTIATION_INFO_SCSV]
+11:59:05.532 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Starting handshake
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Secure session established
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  negotiated protocol: TLSv1.3
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  negotiated cipher suite: TLS_AES_256_GCM_SHA384
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  peer principal: CN=sni.cloudflaressl.com, O="Cloudflare, Inc.", L=San Francisco, ST=California, C=US
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  peer alternative names: [*.reqres.in, reqres.in, sni.cloudflaressl.com]
+11:59:05.658 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  issuer principal: CN=Cloudflare Inc ECC CA-3, O="Cloudflare, Inc.", C=US
+11:59:05.664 [main] DEBUG org.apache.http.impl.conn.DefaultHttpClientConnectionOperator - Connection established 192.168.3.26:61493<->104.26.10.213:443
+11:59:05.664 [main] DEBUG org.apache.http.impl.conn.DefaultManagedHttpClientConnection - http-outgoing-0: set socket timeout to 5000
+11:59:05.664 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Executing request GET /api/default/users/2 HTTP/1.1
+11:59:05.664 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Target auth state: UNCHALLENGED
+11:59:05.665 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Proxy auth state: UNCHALLENGED
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> GET /api/default/users/2 HTTP/1.1
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> Accept: application/json
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> Host: reqres.in
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> Connection: Keep-Alive
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> User-Agent: Apache-HttpClient/4.5.12 (Java/18)
+11:59:05.666 [main] DEBUG org.apache.http.headers - http-outgoing-0 >> Accept-Encoding: gzip,deflate
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "GET /api/default/users/2 HTTP/1.1[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "Accept: application/json[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "Host: reqres.in[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "Connection: Keep-Alive[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "User-Agent: Apache-HttpClient/4.5.12 (Java/18)[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "Accept-Encoding: gzip,deflate[\r][\n]"
+11:59:05.666 [main] DEBUG org.apache.http.wire - http-outgoing-0 >> "[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "HTTP/1.1 404 Not Found[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Date: Sun, 09 Oct 2022 10:59:04 GMT[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Content-Type: application/json; charset=utf-8[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Content-Length: 2[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Connection: keep-alive[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "X-Powered-By: Express[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Access-Control-Allow-Origin: *[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Via: 1.1 vegur[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Cache-Control: max-age=14400[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "CF-Cache-Status: EXPIRED[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=u6UfzI2D0Av9pAZXvddBWdOf%2F9FZrYJcs%2FNGf5suie2kZNoCHSsd3mreBaNFBhmsBoLYOabafBq2BGB%2BXUuNogZt1Cre%2FuEHiZNdtjbaA1bRAOBMdHdAJFrZ0g%3D%3D"}],"group":"cf-nel","max_age":604800}[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}[\r][\n]"
+11:59:05.735 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Vary: Accept-Encoding[\r][\n]"
+11:59:05.736 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "Server: cloudflare[\r][\n]"
+11:59:05.736 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "CF-RAY: 75769ad3beb371c2-LHR[\r][\n]"
+11:59:05.736 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "[\r][\n]"
+11:59:05.736 [main] DEBUG org.apache.http.wire - http-outgoing-0 << "{}"
+11:59:05.740 [main] DEBUG org.apache.http.headers - http-outgoing-0 << HTTP/1.1 404 Not Found
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Date: Sun, 09 Oct 2022 10:59:04 GMT
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Content-Type: application/json; charset=utf-8
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Content-Length: 2
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Connection: keep-alive
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << X-Powered-By: Express
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Access-Control-Allow-Origin: *
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+11:59:05.741 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Via: 1.1 vegur
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Cache-Control: max-age=14400
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << CF-Cache-Status: EXPIRED
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=u6UfzI2D0Av9pAZXvddBWdOf%2F9FZrYJcs%2FNGf5suie2kZNoCHSsd3mreBaNFBhmsBoLYOabafBq2BGB%2BXUuNogZt1Cre%2FuEHiZNdtjbaA1bRAOBMdHdAJFrZ0g%3D%3D"}],"group":"cf-nel","max_age":604800}
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Vary: Accept-Encoding
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << Server: cloudflare
+11:59:05.742 [main] DEBUG org.apache.http.headers - http-outgoing-0 << CF-RAY: 75769ad3beb371c2-LHR
+11:59:05.748 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Connection can be kept alive indefinitely
+11:59:05.753 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection [id: 0][route: {s}->https://reqres.in:443] can be kept alive indefinitely
+11:59:05.753 [main] DEBUG org.apache.http.impl.conn.DefaultManagedHttpClientConnection - http-outgoing-0: set socket timeout to 0
+11:59:05.753 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection released: [id: 0][route: {s}->https://reqres.in:443][total available: 1; route allocated: 1 of 5; total allocated: 1 of 10]
+11:59:05.758 [main] DEBUG com.intuit.karate - response time in milliseconds: 291
+1 < 404
+1 < Date: Sun, 09 Oct 2022 10:59:04 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 2
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+1 < Via: 1.1 vegur
+1 < Cache-Control: max-age=14400
+1 < CF-Cache-Status: EXPIRED
+1 < Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=u6UfzI2D0Av9pAZXvddBWdOf%2F9FZrYJcs%2FNGf5suie2kZNoCHSsd3mreBaNFBhmsBoLYOabafBq2BGB%2BXUuNogZt1Cre%2FuEHiZNdtjbaA1bRAOBMdHdAJFrZ0g%3D%3D"}],"group":"cf-nel","max_age":604800}
+1 < NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+1 < Vary: Accept-Encoding
+1 < Server: cloudflare
+1 < CF-RAY: 75769ad3beb371c2-LHR
+{}
+
+11:59:05.800 [main] ERROR com.intuit.karate - classpath:APIautomationFeatures/ConfigDemo.feature:13
+Then status 200
+status code was: 404, expected: 200, response time in milliseconds: 291, url: https://reqres.in/api/default/users/2, response: 
+{}
+classpath:APIautomationFeatures/ConfigDemo.feature:13
+]]></system-out>
+  </testcase>
+  <testcase name="[1:3] Simple DELETE Request - Demo 1" classname="[APIautomationFeatures/DELETERequest] DELETE API Request" time="0.131"/>
+  <testcase name="[1:7] Hello Santhiya Scenario" classname="[APIautomationFeatures/GETRequest] GET API Request" time="0.002"/>
+  <testcase name="[2:11] Get request without Background - Demo 1 - //https://reqres.in/" classname="[APIautomationFeatures/GETRequest] GET API Request" time="0.099"/>
+  <testcase name="[3:22] Get request with Background &amp; Path - Demo 2" classname="[APIautomationFeatures/GETRequest] GET API Request" time="0.116"/>
+  <testcase name="[4:29] Get request with Background, Path &amp; Params - Demo 3" classname="[APIautomationFeatures/GETRequest] GET API Request" time="0.094"/>
+  <testcase name="[5:37] Get request with Assertion - Demo 4" classname="[APIautomationFeatures/GETRequest] GET API Request" time="0.167"/>
+  <testcase name="[1:10] Simple POST Request - Demo 1" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.139"/>
+  <testcase name="[2:18] POST Request with Background - Demo 2" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.128"/>
+  <testcase name="[3:26] POST Request with Assertion - Demo 3" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.188"/>
+  <testcase name="[4:35] POST Request with Assertion from JSON file - Demo 4" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.139"/>
+  <testcase name="[5:45] POST with read Request body from JSON file - 1st Method - Demo 5A" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.117"/>
+  <testcase name="[6:56] POST with read Request body from JSON file - 2nd Method - Demo 5B" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.128"/>
+  <testcase name="[7:66] POST with read Request body from JSON file - Relative Path - Demo 6" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.123"/>
+  <testcase name="[8:79] POST with read Request body from JSON file and Change Request Values - Demo 7" classname="[APIautomationFeatures/POSTRequest] POST API Request" time="0.162">
+    <error message="match failed: EQUALS&#10;  $ | not equal | actual has 1 more key(s) than expected - {&quot;job&quot;:&quot;Manager&quot;} (MAP:MAP)&#10;  {&quot;name&quot;:&quot;Sathiesh&quot;,&quot;Job&quot;:&quot;Engineer&quot;,&quot;job&quot;:&quot;Manager&quot;,&quot;id&quot;:&quot;555&quot;,&quot;createdAt&quot;:&quot;2022-10-09T10:59:07.587Z&quot;}&#10;  {&quot;name&quot;:&quot;Sathiesh&quot;,&quot;Job&quot;:&quot;Engineer&quot;,&quot;id&quot;:&quot;#string&quot;,&quot;createdAt&quot;:&quot;#ignore&quot;}&#10;&#10;&#10;classpath:APIautomationFeatures/POSTRequest.feature:86" type="com.intuit.karate.KarateException">com.intuit.karate.KarateException: 
+match failed: EQUALS
+  $ | not equal | actual has 1 more key(s) than expected - {"job":"Manager"} (MAP:MAP)
+  {"name":"Sathiesh","Job":"Engineer","job":"Manager","id":"555","createdAt":"2022-10-09T10:59:07.587Z"}
+  {"name":"Sathiesh","Job":"Engineer","id":"#string","createdAt":"#ignore"}
+
+
+classpath:APIautomationFeatures/POSTRequest.feature:86
+</error>
+    <system-out><![CDATA[11:59:08.214 [main] INFO com.intuit.karate - The value of env is: null 
+11:59:08.217 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath - Evaluating path: $
+11:59:08.219 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath - Evaluating path: $
+11:59:08.219 [main] DEBUG com.intuit.karate.core.ScenarioEngine - over-writing existing variable 'requestBody' with new value: read ("request.json")
+11:59:08.219 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath - Evaluating path: $
+11:59:08.224 [main] DEBUG org.apache.http.client.protocol.RequestAddCookies - CookieSpec selected: karate
+11:59:08.224 [main] DEBUG org.apache.http.client.protocol.RequestAuthCache - Auth cache not set in the context
+11:59:08.224 [main] DEBUG com.intuit.karate - request:
+1 > POST https://reqres.in/api/users
+1 > accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 52
+1 > Host: reqres.in
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/18)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Sathiesh","Job":"Engineer","job":"Manager"}
+
+11:59:08.224 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection request: [route: {s}->https://reqres.in:443][total available: 0; route allocated: 0 of 5; total allocated: 0 of 10]
+11:59:08.224 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection leased: [id: 13][route: {s}->https://reqres.in:443][total available: 0; route allocated: 1 of 5; total allocated: 1 of 10]
+11:59:08.224 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Opening connection {s}->https://reqres.in:443
+11:59:08.225 [main] DEBUG org.apache.http.impl.conn.DefaultHttpClientConnectionOperator - Connecting to reqres.in/104.26.10.213:443
+11:59:08.225 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Connecting socket to reqres.in/104.26.10.213:443 with timeout 5000
+11:59:08.240 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Enabled protocols: [TLSv1.3, TLSv1.2]
+11:59:08.240 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Enabled cipher suites:[TLS_AES_256_GCM_SHA384, TLS_AES_128_GCM_SHA256, TLS_CHACHA20_POLY1305_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_DHE_RSA_WITH_AES_256_GCM_SHA384, TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256, TLS_DHE_DSS_WITH_AES_256_GCM_SHA384, TLS_DHE_RSA_WITH_AES_128_GCM_SHA256, TLS_DHE_DSS_WITH_AES_128_GCM_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256, TLS_DHE_RSA_WITH_AES_256_CBC_SHA256, TLS_DHE_DSS_WITH_AES_256_CBC_SHA256, TLS_DHE_RSA_WITH_AES_128_CBC_SHA256, TLS_DHE_DSS_WITH_AES_128_CBC_SHA256, TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384, TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384, TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256, TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256, TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_DHE_RSA_WITH_AES_256_CBC_SHA, TLS_DHE_DSS_WITH_AES_256_CBC_SHA, TLS_DHE_RSA_WITH_AES_128_CBC_SHA, TLS_DHE_DSS_WITH_AES_128_CBC_SHA, TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA, TLS_ECDH_RSA_WITH_AES_256_CBC_SHA, TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA, TLS_ECDH_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_GCM_SHA384, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_256_CBC_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA256, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_EMPTY_RENEGOTIATION_INFO_SCSV]
+11:59:08.240 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Starting handshake
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory - Secure session established
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  negotiated protocol: TLSv1.3
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  negotiated cipher suite: TLS_AES_256_GCM_SHA384
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  peer principal: CN=sni.cloudflaressl.com, O="Cloudflare, Inc.", L=San Francisco, ST=California, C=US
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  peer alternative names: [*.reqres.in, reqres.in, sni.cloudflaressl.com]
+11:59:08.286 [main] DEBUG org.apache.http.conn.ssl.SSLConnectionSocketFactory -  issuer principal: CN=Cloudflare Inc ECC CA-3, O="Cloudflare, Inc.", C=US
+11:59:08.286 [main] DEBUG org.apache.http.impl.conn.DefaultHttpClientConnectionOperator - Connection established 192.168.3.26:61506<->104.26.10.213:443
+11:59:08.286 [main] DEBUG org.apache.http.impl.conn.DefaultManagedHttpClientConnection - http-outgoing-13: set socket timeout to 5000
+11:59:08.286 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Executing request POST /api/users HTTP/1.1
+11:59:08.286 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Target auth state: UNCHALLENGED
+11:59:08.286 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Proxy auth state: UNCHALLENGED
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> POST /api/users HTTP/1.1
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> accept: application/json
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> Content-Type: application/json; charset=UTF-8
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> Content-Length: 52
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> Host: reqres.in
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> Connection: Keep-Alive
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> User-Agent: Apache-HttpClient/4.5.12 (Java/18)
+11:59:08.287 [main] DEBUG org.apache.http.headers - http-outgoing-13 >> Accept-Encoding: gzip,deflate
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "POST /api/users HTTP/1.1[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "accept: application/json[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "Content-Type: application/json; charset=UTF-8[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "Content-Length: 52[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "Host: reqres.in[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "Connection: Keep-Alive[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "User-Agent: Apache-HttpClient/4.5.12 (Java/18)[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "Accept-Encoding: gzip,deflate[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "[\r][\n]"
+11:59:08.287 [main] DEBUG org.apache.http.wire - http-outgoing-13 >> "{"name":"Sathiesh","Job":"Engineer","job":"Manager"}"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "HTTP/1.1 201 Created[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Date: Sun, 09 Oct 2022 10:59:07 GMT[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Content-Type: application/json; charset=utf-8[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Content-Length: 102[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Connection: keep-alive[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "X-Powered-By: Express[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Access-Control-Allow-Origin: *[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Etag: W/"66-Om6j6npxEo52XB4EMFyqvNZrii8"[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Via: 1.1 vegur[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "CF-Cache-Status: DYNAMIC[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=d71zhcCidXzm3TlAYlVXDIQFUROpFjLUvtvC7%2Fbqx%2F2xpxabTxQcaDAdQms49bkkDm3%2BU%2F0pZu3%2BaXbvJuyHEtKN1bFAG0OlB5v6mQ8Ad6xIgNdGe2FoNPajlA%3D%3D"}],"group":"cf-nel","max_age":604800}[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "Server: cloudflare[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "CF-RAY: 75769ae41e28dd1f-LHR[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "[\r][\n]"
+11:59:08.373 [main] DEBUG org.apache.http.wire - http-outgoing-13 << "{"name":"Sathiesh","Job":"Engineer","job":"Manager","id":"555","createdAt":"2022-10-09T10:59:07.587Z"}"
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << HTTP/1.1 201 Created
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Date: Sun, 09 Oct 2022 10:59:07 GMT
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Content-Type: application/json; charset=utf-8
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Content-Length: 102
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Connection: keep-alive
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << X-Powered-By: Express
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Access-Control-Allow-Origin: *
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Etag: W/"66-Om6j6npxEo52XB4EMFyqvNZrii8"
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Via: 1.1 vegur
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << CF-Cache-Status: DYNAMIC
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=d71zhcCidXzm3TlAYlVXDIQFUROpFjLUvtvC7%2Fbqx%2F2xpxabTxQcaDAdQms49bkkDm3%2BU%2F0pZu3%2BaXbvJuyHEtKN1bFAG0OlB5v6mQ8Ad6xIgNdGe2FoNPajlA%3D%3D"}],"group":"cf-nel","max_age":604800}
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << Server: cloudflare
+11:59:08.373 [main] DEBUG org.apache.http.headers - http-outgoing-13 << CF-RAY: 75769ae41e28dd1f-LHR
+11:59:08.373 [main] DEBUG org.apache.http.impl.execchain.MainClientExec - Connection can be kept alive indefinitely
+11:59:08.373 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection [id: 13][route: {s}->https://reqres.in:443] can be kept alive indefinitely
+11:59:08.373 [main] DEBUG org.apache.http.impl.conn.DefaultManagedHttpClientConnection - http-outgoing-13: set socket timeout to 0
+11:59:08.373 [main] DEBUG org.apache.http.impl.conn.PoolingHttpClientConnectionManager - Connection released: [id: 13][route: {s}->https://reqres.in:443][total available: 1; route allocated: 1 of 5; total allocated: 1 of 10]
+11:59:08.373 [main] DEBUG com.intuit.karate - response time in milliseconds: 149
+1 < 201
+1 < Date: Sun, 09 Oct 2022 10:59:07 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 102
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Etag: W/"66-Om6j6npxEo52XB4EMFyqvNZrii8"
+1 < Via: 1.1 vegur
+1 < CF-Cache-Status: DYNAMIC
+1 < Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v3?s=d71zhcCidXzm3TlAYlVXDIQFUROpFjLUvtvC7%2Fbqx%2F2xpxabTxQcaDAdQms49bkkDm3%2BU%2F0pZu3%2BaXbvJuyHEtKN1bFAG0OlB5v6mQ8Ad6xIgNdGe2FoNPajlA%3D%3D"}],"group":"cf-nel","max_age":604800}
+1 < NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+1 < Server: cloudflare
+1 < CF-RAY: 75769ae41e28dd1f-LHR
+{"name":"Sathiesh","Job":"Engineer","job":"Manager","id":"555","createdAt":"2022-10-09T10:59:07.587Z"}
+
+11:59:08.376 [main] ERROR com.intuit.karate - classpath:APIautomationFeatures/POSTRequest.feature:86
+And match response == expectedOutput
+match failed: EQUALS
+  $ | not equal | actual has 1 more key(s) than expected - {"job":"Manager"} (MAP:MAP)
+  {"name":"Sathiesh","Job":"Engineer","job":"Manager","id":"555","createdAt":"2022-10-09T10:59:07.587Z"}
+  {"name":"Sathiesh","Job":"Engineer","id":"#string","createdAt":"#ignore"}
+
+
+classpath:APIautomationFeatures/POSTRequest.feature:86
+]]></system-out>
+  </testcase>
+  <testcase name="[1:3] Simple PUT Request - Demo 1" classname="[APIautomationFeatures/PUTRequest] PUT API Request" time="0.141"/>
+  <testcase name="[2:10] Simple PATCH Request - Demo 1" classname="[APIautomationFeatures/PUTRequest] PUT API Request" time="0.153"/>
+</testsuite>

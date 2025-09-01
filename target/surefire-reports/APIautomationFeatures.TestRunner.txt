@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: APIautomationFeatures.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 18, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 5.043 s <<< FAILURE! - in APIautomationFeatures.TestRunner
+[2:10] BaseURL - Demo 2([APIautomationFeatures/ConfigDemo] karate-config Demo)  Time elapsed: 0.526 s  <<< ERROR!
+com.intuit.karate.KarateException: 
+status code was: 404, expected: 200, response time in milliseconds: 291, url: https://reqres.in/api/default/users/2, response: 
+{}
+classpath:APIautomationFeatures/ConfigDemo.feature:13
+
+[8:79] POST with read Request body from JSON file and Change Request Values - Demo 7([APIautomationFeatures/POSTRequest] POST API Request)  Time elapsed: 0.162 s  <<< ERROR!
+com.intuit.karate.KarateException: 
+match failed: EQUALS
+  $ | not equal | actual has 1 more key(s) than expected - {"job":"Manager"} (MAP:MAP)
+  {"name":"Sathiesh","Job":"Engineer","job":"Manager","id":"555","createdAt":"2022-10-09T10:59:07.587Z"}
+  {"name":"Sathiesh","Job":"Engineer","id":"#string","createdAt":"#ignore"}
+
+
+classpath:APIautomationFeatures/POSTRequest.feature:86
+

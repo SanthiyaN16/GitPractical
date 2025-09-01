@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"APIautomationFeatures\/DELETERequest[1:3]","start":1665314709804,"end":1665314710968,"title":"APIautomationFeatures\/DELETERequest[1:3] 12:25:09.804-12:25:10.968 Simple DELETE Request - Demo 1"},{"id":2,"group":1,"content":"APIautomationFeatures\/ConfigDemo[1:7]","start":1665314707947,"end":1665314708112,"title":"APIautomationFeatures\/ConfigDemo[1:7] 12:25:07.947-12:25:08.112 Global Variable - Demo 1"},{"id":3,"group":1,"content":"APIautomationFeatures\/ConfigDemo[2:10]","start":1665314708121,"end":1665314709265,"title":"APIautomationFeatures\/ConfigDemo[2:10] 12:25:08.121-12:25:09.265 BaseURL - Demo 2","className":"failed"},{"id":4,"group":1,"content":"APIautomationFeatures\/PUTRequest[1:3]","start":1665314717658,"end":1665314717770,"title":"APIautomationFeatures\/PUTRequest[1:3] 12:25:17.658-12:25:17.770 Simple PUT Request - Demo 1"},{"id":5,"group":1,"content":"APIautomationFeatures\/PUTRequest[2:10]","start":1665314717774,"end":1665314717907,"title":"APIautomationFeatures\/PUTRequest[2:10] 12:25:17.774-12:25:17.907 Simple PATCH Request - Demo 1"},{"id":6,"group":1,"content":"APIautomationFeatures\/GETRequest[1:7]","start":1665314711017,"end":1665314711019,"title":"APIautomationFeatures\/GETRequest[1:7] 12:25:11.017-12:25:11.019 Hello Santhiya Scenario"},{"id":7,"group":1,"content":"APIautomationFeatures\/GETRequest[2:11]","start":1665314711022,"end":1665314711997,"title":"APIautomationFeatures\/GETRequest[2:11] 12:25:11.022-12:25:11.997 Get request without Background - Demo 1 - \/\/https:\/\/reqres.in\/"},{"id":8,"group":1,"content":"APIautomationFeatures\/GETRequest[3:22]","start":1665314712001,"end":1665314712912,"title":"APIautomationFeatures\/GETRequest[3:22] 12:25:12.001-12:25:12.912 Get request with Background & Path - Demo 2"},{"id":9,"group":1,"content":"APIautomationFeatures\/GETRequest[4:29]","start":1665314712917,"end":1665314713937,"title":"APIautomationFeatures\/GETRequest[4:29] 12:25:12.917-12:25:13.937 Get request with Background, Path & Params - Demo 3"},{"id":10,"group":1,"content":"APIautomationFeatures\/GETRequest[5:37]","start":1665314713945,"end":1665314714569,"title":"APIautomationFeatures\/GETRequest[5:37] 12:25:13.945-12:25:14.569 Get request with Assertion - Demo 4"},{"id":11,"group":1,"content":"APIautomationFeatures\/POSTRequest[1:10]","start":1665314714740,"end":1665314715160,"title":"APIautomationFeatures\/POSTRequest[1:10] 12:25:14.740-12:25:15.160 Simple POST Request - Demo 1"},{"id":12,"group":1,"content":"APIautomationFeatures\/POSTRequest[2:18]","start":1665314715166,"end":1665314715982,"title":"APIautomationFeatures\/POSTRequest[2:18] 12:25:15.166-12:25:15.982 POST Request with Background - Demo 2"},{"id":13,"group":1,"content":"APIautomationFeatures\/POSTRequest[3:26]","start":1665314715988,"end":1665314716526,"title":"APIautomationFeatures\/POSTRequest[3:26] 12:25:15.988-12:25:16.526 POST Request with Assertion - Demo 3"},{"id":14,"group":1,"content":"APIautomationFeatures\/POSTRequest[4:35]","start":1665314716529,"end":1665314716949,"title":"APIautomationFeatures\/POSTRequest[4:35] 12:25:16.529-12:25:16.949 POST Request with Assertion from JSON file - Demo 4"},{"id":15,"group":1,"content":"APIautomationFeatures\/POSTRequest[5:45]","start":1665314716956,"end":1665314717082,"title":"APIautomationFeatures\/POSTRequest[5:45] 12:25:16.956-12:25:17.082 POST with read Request body from JSON file - 1st Method - Demo 5A"},{"id":16,"group":1,"content":"APIautomationFeatures\/POSTRequest[6:56]","start":1665314717085,"end":1665314717208,"title":"APIautomationFeatures\/POSTRequest[6:56] 12:25:17.085-12:25:17.208 POST with read Request body from JSON file - 2nd Method - Demo 5B"},{"id":17,"group":1,"content":"APIautomationFeatures\/POSTRequest[7:66]","start":1665314717214,"end":1665314717347,"title":"APIautomationFeatures\/POSTRequest[7:66] 12:25:17.214-12:25:17.347 POST with read Request body from JSON file - Relative Path - Demo 6"},{"id":18,"group":1,"content":"APIautomationFeatures\/POSTRequest[8:79]","start":1665314717350,"end":1665314717481,"title":"APIautomationFeatures\/POSTRequest[8:79] 12:25:17.350-12:25:17.481 POST with read Request body from JSON file and Change Request Values - Demo 7","className":"failed"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
